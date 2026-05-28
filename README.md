@@ -26,6 +26,10 @@ The project demonstrates smart contract creation, deployment, verification, auto
 
 `0x665B5D2BaFF6853C4428641d1765C20C218bd960`
 
+### Deployment Transaction Hash
+
+`0x271efe7d3cd9ce57db9628be14432b572cce48cbfbb2454fc98781a4652f5a54`
+
 ### Explorer Link
 
 https://eth-sepolia.blockscout.com/address/0x665B5D2BaFF6853C4428641d1765C20C218bd960#code
