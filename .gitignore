@@ -17,8 +17,6 @@
 /types
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Hardhat coverage reports
@@ -29,3 +27,4 @@
 
 # Snapshot cheatcodes output
 /snapshots
+config.bat
