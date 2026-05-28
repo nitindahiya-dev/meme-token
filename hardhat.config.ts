@@ -17,6 +17,13 @@ export default defineConfig({
       url: process.env.SEPOLIA_RPC_URL!,
       accounts: [process.env.PRIVATE_KEY!],
     },
+
+    baseSepolia: {
+      type: "http",
+      chainType: "generic",
+      url: process.env.BASE_SEPOLIA_RPC_URL!,
+      accounts: [process.env.PRIVATE_KEY!],
+    },
   },
 
   etherscan: {
